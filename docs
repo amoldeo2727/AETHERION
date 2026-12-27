@@ -1,0 +1,16 @@
+# Model assumptions
+
+## Gravity and escape velocity
+Newtonian point-mass approximations: `g = G M / R²`; `v_escape = sqrt(2 G M / R)`. Rotation, oblateness, and internal mass distribution are ignored.
+
+## Equilibrium temperature
+`T_eq = [L (1 - A) / (16 π σ d²)]^(1/4)`. Assumes uniform redistribution and no greenhouse effect.
+
+## Atmospheric scale height
+`H = R_universal T / (M_molar g)`. Assumes an isothermal ideal gas with one representative molar mass.
+
+## Terrain
+The seeded random height field is a procedural placeholder, not a geological model.
+
+## Settlement indicators
+Thresholds are exploratory heuristics. They do not certify habitability, safety, or engineering feasibility.
