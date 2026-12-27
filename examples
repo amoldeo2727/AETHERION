@@ -1,0 +1,11 @@
+{
+  "name": "Earth-like",
+  "mass_kg": 5.9722e24,
+  "radius_m": 6371000,
+  "orbital_distance_m": 149597870700,
+  "albedo": 0.3,
+  "stellar_luminosity_w": 3.828e26,
+  "atmospheric_molar_mass_kg_mol": 0.02897,
+  "surface_temperature_k": 288,
+  "atmospheric_pressure_pa": 101325
+}
